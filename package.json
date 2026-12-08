@@ -1,0 +1,30 @@
+{
+  "name": "grain-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.180.0",
+    "@react-three/fiber": "^9.3.0",
+    "opentype.js": "1.3.4"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "@types/opentype.js": "^1.3.8",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "vite": "^6.4.0",
+    "typescript": "~5.8.3"
+  }
+}
